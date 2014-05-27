@@ -1,4 +1,3 @@
-# Creating a Local Branch for an Issue
 The first thing a team member should do when tackling an issue is to create a local branch which will contain all the changes required to solve it. Eventually, after being reasonably confident that the issue is resolved, the branch will be pushed to the remote so that it can be pulled to the beamline machine for testing. Once testing is sufficiently performed, the branch will be merged back into that team members particular master branch.
 
 ## How to create a local branch for an issue
