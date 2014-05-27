@@ -1,4 +1,3 @@
-# Committing Changes to an Issue Branch
 At reasonably logical intervals while working on an issue, team members should commit their changes into their local branch. This ensures that should a wrong turn be taken, the least amount of work as possible is lost. Committed changes should be given a reasonably descriptive list of the changes made, in order for future team members who may work on related issues (or continuing on with the same issue) have some idea of what the current state of the issue is, and the approach taken to resolve it.
 
 ## How to Commit a Change to Your Local Branch
