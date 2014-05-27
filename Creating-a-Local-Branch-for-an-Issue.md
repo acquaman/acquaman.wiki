@@ -7,9 +7,8 @@ The first thing a team member should do when tackling an issue is to create a lo
 `cd beamline/programming/acquaman`
 * Ensure that you are on the current master branch for your development:
 `git branch`
-* Ensure that there are no pending changes within your master branch which may require committing.
-* If you are not on the correct branch, then switch branches:
-`git checkout branchname` where branchname is the master branch from which you wish to fork.
+* If you're not on the master branch, then switch to it: `git checkout Master`, where Master is the current master branch from which you are working.
+* Ensure that there are no pending changes within your master branch which may require committing: `git status`
 * Create a new local branch for your particular issue:
 `git checkout -b Issue###` where Issue### is the name of the issue you wish to work on.
 * Endure that you have been moved to the new branch you've created:
