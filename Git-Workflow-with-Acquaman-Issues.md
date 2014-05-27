@@ -1,0 +1,14 @@
+# Git Workflow with Acquaman
+This page details the workflow of an issue from creation, through testing, to completion. Sticking within this general workflow allows the management of issues and the tracking of changes as simple as possible.
+
+## The life of an issue
+In Acquaman, in general, issues should follow a general path:
+* Problem/feature request is noted by a user of the system.
+* An issue is added to github with as much information as is reasonable, detailing the issue.
+* The issue is claimed by a member of the Acquaman team on github.
+* That team member creates a local branch with the name "Issue###", where ### is the number the issue is assigned by github
+* The team member makes changes within that branch, committing at logical intervals with a reasonably descriptive message, adding the commit messages and commit hash to the issue thread of github.
+* Once the team member believes the issue to be fixed they mark the issue in github as "Awaiting Testing"
+* When an opportunity arises to test the changes on the beamline, the team member pushes their issue branch onto the remote github repository.
+* The team member can then pull this issue from the remote github repository and test it on the beamline.
+* When confident that the changes have been sufficiently tested, the team member can merge these changes back into the master branch, and mark the issue as closed on github.
