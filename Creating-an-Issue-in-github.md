@@ -1,5 +1,5 @@
 # Creating an Issue in github
-Github is a powerful tool for the tracking issues within Acquaman. In order to facilitate team members being able to claim relevant issues and track down their cause easily descriptive messages and relevant labels should be provided as much as can be reasonably expected.
+Github is a powerful tool for the tracking issues within Acquaman. In order to facilitate team members being able to claim relevant issues and track down their cause easily, reasonably descriptive messages and relevant labels should be provided.
 
 ## How to create an issue ticket
 * Navigate to the [github issues page](https://github.com/acquaman/acquaman/issues?state=open)
