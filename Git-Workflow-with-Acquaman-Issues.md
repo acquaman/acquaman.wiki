@@ -4,7 +4,7 @@ This page details the workflow of an issue from creation, through testing, to co
 ## The life of an issue
 In Acquaman, in general, issues should follow a general path:
 * Problem/feature request is noted by a user of the system.
-* An issue is added to github with as much information as is reasonable, detailing the issue.
+* An issue is added to github with as much information as is reasonable, detailing the issue. (see [Creating an Issue](https://github.com/acquaman/acquaman/wiki/Creating-an-Issue-in-github))
 * The issue is claimed by a member of the Acquaman team on github.
 * That team member creates a local branch with the name "Issue###", where ### is the number the issue is assigned by github
 * The team member makes changes within that branch, committing at logical intervals with a reasonably descriptive message, adding the commit messages and commit hash to the issue thread of github.
