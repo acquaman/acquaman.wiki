@@ -9,6 +9,6 @@ In Acquaman, in general, issues should follow a general path:
 * That team member creates a local branch with the name "Issue###", where ### is the number the issue is assigned by github (see [Creating a Local Branch for an Issue](https://github.com/acquaman/acquaman/wiki/Creating-a-Local-Branch-for-an-Issue))
 * The team member makes changes within that branch, committing at logical intervals with a reasonably descriptive message. (see [Committing Changes to an Issue Branch ](https://github.com/acquaman/acquaman/wiki/Committing-Changes-to-an-Issue-Branch))
 * Once the team member believes the issue to be fixed they mark the issue with the "Awaiting Testing" label in github
-* When an opportunity arises to test the changes on the beamline, the team member pushes their issue branch onto the remote github repository.
-* The team member can then pull this issue from the remote github repository and test it on the beamline.
+* When an opportunity arises to test the changes on the beamline, the team member pushes their issue branch onto the remote github repository. (see [Working With the Remote Acquaman GitHub Repository](https://github.com/acquaman/acquaman/wiki/Working-With-the-Remote-Acquaman-GitHub-Repository))
+* The team member can then pull this issue from the remote github repository and test it on the beamline. (see [Working With the Remote Acquaman GitHub Repository](https://github.com/acquaman/acquaman/wiki/Working-With-the-Remote-Acquaman-GitHub-Repository))
 * When confident that the changes have been sufficiently tested, the team member can merge these changes back into the master branch, and mark the issue as closed on github.
