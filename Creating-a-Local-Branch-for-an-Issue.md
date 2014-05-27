@@ -5,8 +5,9 @@ The first thing a team member should do when tackling an issue is to create a lo
 * First, select an issue to be solved
 * Navigate to the Acquaman development folder: 
 `cd beamline/programming/acquaman`
-* Endure that you are on the current master branch for your development:
+* Ensure that you are on the current master branch for your development:
 `git branch`
+* Ensure that there are no pending changes within your master branch which may require committing.
 * If you are not on the correct branch, then switch branches:
 `git checkout branchname` where branchname is the master branch from which you wish to fork.
 * Create a new local branch for your particular issue:
@@ -16,5 +17,10 @@ The first thing a team member should do when tackling an issue is to create a lo
 
 You will now be able to make changes to the local branch, without altering any other code in any other branches.
 
-## Note
-If you wish to switch from one branch to another, endure that all your changes are committed before switching.
+## Notes
+The master branch for development for each particular team member is often different, and is not necessarily the actual repository 'master'.
+
+If there are changes to be committed on the master before you branch you can run: `git diff filepath` where filepath is the path from the git folder to the file. This should give you information on what the pending change is.
+
+If you wish to switch from one branch to another, ensure that all your changes are committed before switching.
+
