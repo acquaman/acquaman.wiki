@@ -23,4 +23,9 @@ for alterations, the format:
 Altered:
 - removed call to ClassName1::functionName1() within ClassName2::functionName2() to stop ClassName2 doing Z
 
+for removals, the format:
+
+Removed:
+- removed class ClassName1 because it was replaced by class ClassName2
+- removed the function ClassName::functionName1() because it caused a performance issue in ClassName::functionName2()
 
