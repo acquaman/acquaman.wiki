@@ -1,4 +1,4 @@
-This page details the workflow of an issue from creation, through testing, to completion. Sticking within this general workflow allows the management of issues and the tracking of changes as simple as possible.
+This page details the workflow of an issue from creation, through testing, to completion. Sticking within this general workflow makes the management of issues and the tracking of changes as simple as possible.
 
 ## The life of an issue
 In Acquaman, in general, issues should follow a general path:
