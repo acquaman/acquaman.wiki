@@ -1,4 +1,4 @@
-When a branch has been merged into the required master branch and deployed on the beamline for a sufficient length of time to be confident that the issue has been resolved it will be necessary to clean up the list of local and remote branches. Deleting local and remote branches prevents the repository from becoming unnecessarily cluttered.
+When a branch has been merged into the required master branch and deployed on the beamline for a sufficient length of time to be confident that the issue has been resolved, it will be necessary to clean up the list of local and remote branches. Deleting local and remote branches prevents the repository from becoming unnecessarily cluttered.
 
 ## Deleting a Local Branch
 **Note:**
