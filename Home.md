@@ -1,4 +1,4 @@
-This wiki details some of the working practices of Acquaman development and provides an overview which should help those new to working developing Acquaman get acquainted with the overall structure and development paradigms used when contributing. All Acquaman team members are welcome to contribute to the wiki if they feel a process or concept is inadequately covered within this documentation.
+This wiki details some of the working practices of Acquaman development and provides an overview which should help those new to working developing Acquaman get acquainted with the overall structure and development paradigms used in building the system. All Acquaman team members are welcome to contribute to the wiki if they feel a process or concept is inadequately covered within this documentation.
 
 # Git and Acquaman
 Acquaman development is organized using the Git version control system, and GitHub repository. This includes GitHub's hosting of the code-base, issue tracking and the wiki here for documentation.
