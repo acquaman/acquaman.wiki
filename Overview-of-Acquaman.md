@@ -4,7 +4,7 @@ This page provides a general overview of Acquaman.
 Acquman is written in C++, using the Qt library (currently version 4.8.4)  for enhanced OOP functionality and to provide a basis from which the Acquaman GUI is derived. It is strongly recommended to use QtCreator to do all development for Acquaman, owing to the nature of the Qt meta object system and the qmake build system. For anyone new to Qt development, it is highly recommended to look at some of the many tutorials provided for Qt at the Qt [tutorials](http://qt-project.org/doc/qt-4.8/tutorials.html) website.
 
 **Note:**
-* Acquaman does not use the ui WYSIWYG/QML designer to do any of its user interface construction. All GUI elements are to be written in C++
+* Acquaman does not use the ui WYSIWYG/QML designer to do any of its user interface construction. All GUI elements are to be written in C++ and Qt code.
 
 ## The General Structure of Acquaman
 Acquaman is designed from the beginning to be beamline, and even facility, agnostic. Each beamline has its own project file in which all the code specific to it resides, each using the common Acquaman project. To facilitate this the structure of the classes is broken down into three main areas:
