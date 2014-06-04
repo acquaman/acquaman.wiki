@@ -37,8 +37,8 @@ private:
 
 public:
     // Getters:
-    int SumOfLengths();
-    QString DescriptionOfThings();
+    int sumOfLengths();
+    QString descriptionOfThings();
 
     // Setters:
     void setSumOfLengths(int newValue);
@@ -60,4 +60,4 @@ When writing widgets or any UI element team members should abide by the followin
 
 ## Comments
 * Use Doxygen style comments on all functions and members in header files `(/// or /!* */)`
-* Use additional refular comments in cpp file to explain complex details `(// or /* */)`
+* Use additional regular comments in cpp file to explain complex details `(// or /* */)`
