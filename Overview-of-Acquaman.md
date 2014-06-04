@@ -1,4 +1,4 @@
-The following is designed to provide an overview of coding styles, conventions, design patters and core classes used in the development of Acquaman
+The following is designed to provide an overview of coding styles, conventions, design patterns and core classes used in the development of Acquaman
 
 Page          | Description
 ------------- | -------------
