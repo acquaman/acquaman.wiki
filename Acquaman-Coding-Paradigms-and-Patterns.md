@@ -32,3 +32,55 @@ class SGMSuperScanController : public AMScanController{
 [...]
 };
 ```
+## Singletons
+Many of the classes in Acquaman use the [singleton pattern](http://en.wikipedia.org/wiki/Singleton_pattern), eg There is only one SGM beamline, and it should be globally accessible from anywhere within SGM Acquaman's code. In order to create and use a singleton class, the usual convention is used in Acquaman:
+* Include a static instance of the class within itself, marked either protected or private
+* Ensure the constructor for the class is private
+* Create a public getter function which initializes the instance, if it hasn't been already, and returns it
+
+Creation:
+```C++
+class ExampleSingleton{
+private:
+    static ExampleSingleton* exampleInstance_;
+    ExampleSingleton();    //Constructor is private, to ensure only place that the singleton can be constructed is within the class itself
+
+public:
+    static ExampleSingleton* s() {
+        if(exampleInstance_ == 0)
+            exampleInstance_ = new ExampleSingleton(); //Only place constructor is ever called
+
+        return exampleInstance_;
+    }
+
+};
+```
+Usage:
+```C++
+#include "ExampleSingleton.h"
+    [...]
+    ExampleSingleton* referenceToSingleton_ = ExampleSingleton::s();
+    [...]
+```
+
+This ensures that where ever ExampleSingleton::s() is called from, it was always refer to the same object as any other call.
+
+## Registrations
+Some Acquaman classes use a registration system to manage a relationship between co-ordinated types. This is usually managed through a 'support' class, which has a templated register function within it. 
+
+Registering:
+```C++
+AMAppControllerSupport::registerClass<SGMXASScanConfiguration, AMExporterGeneralAscii, AMExporterOptionGeneralAscii>(matchIDs.at(0), dbSGM->connectionName());
+```
+
+Calling:
+```C++
+AMExporterOption* autoExporterOption = AMAppControllerSupport::createExporterOption(config);
+```
+
+# Const Keyword
+* Like Qt, Acquaman makes use of the const keyword	
+* Many classes have member functions that are declared `const QString name() const;` ~ This indicates that calling this function won’t make any changes to the instance you call it on	
+* Acquaman also returns many const objects (or const pointers to objects) ~ This means that you can access some member, but you are not allowed to change it
+
+**Note** The const keyword is pervasive: if a function returns a const pointer you can only call const functions on it
