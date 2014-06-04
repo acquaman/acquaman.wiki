@@ -24,7 +24,7 @@ class AMScanController{
 [...]
 };
 ```
-The pure function means that an ScanController which inherits from AMScanController has to specify a cancelImplementation:
+The pure function means that a ScanController which inherits from AMScanController has to specify a cancelImplementation:
 ```C++
 class SGMSuperScanController : public AMScanController{
 [...]   
