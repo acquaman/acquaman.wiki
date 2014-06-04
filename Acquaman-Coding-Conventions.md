@@ -48,7 +48,7 @@ signals:
     // Signals:
     void sumOfLengthsChanged();
     void descriptionOfThingsChanged();
-}
+};
 ```
 
 ## Writing Widgets
