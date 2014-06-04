@@ -4,3 +4,6 @@ This wiki details some of the working practices of Acquaman development and prov
 Acquaman development is organized using the Git version control system, and GitHub repository. This includes GitHub's hosting of the code-base, issue tracking and the wiki here for documentation.
 
 For more information on working practices with Git and Acquaman, see [Git Workflow with Acquaman Issues](https://github.com/acquaman/acquaman/wiki/Git-Workflow-with-Acquaman-Issues)
+
+## Acquaman Development Conventions
+For an overview of the styles, patterns and conventions used in Acquaman, as well as a description of some of the code classes, see the [Acquaman Overview](https://github.com/acquaman/acquaman/wiki/Overview-of-Acquaman) page.
