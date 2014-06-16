@@ -7,3 +7,7 @@
 - [Cleaning up Branches](https://github.com/acquaman/acquaman/wiki/Cleaning-Up-Local-and-Remote-Branches)
 
 ## [Acquaman Overview](https://github.com/acquaman/acquaman/wiki/Overview-of-Acquaman)
+- [Coding Conventions](https://github.com/acquaman/acquaman/wiki/Acquaman-Coding-Conventions)
+- [Paradigms](https://github.com/acquaman/acquaman/wiki/Acquaman-Coding-Paradigms-and-Patterns)
+- Core Classes
+- Qt Creator
