@@ -7,5 +7,5 @@ Until an issue is ready for testing, the local branch created for that issues li
 
 ## Pulling an Issue from Remote to Local
 * On the machine which you wish to test the branch on, navigate to the Acquaman development folder in the build environment your beamline uses for building Acquaman `cd beamline/programming/acquaman`
-* Create a new local branch which mirrors your issue branch currently on the remote: `git checkout -b origin/Issue###` where Issue### is the branch name you wish to get from the remote.
+* Create a new local branch which mirrors your issue branch currently on the remote: `git checkout -b Issue### origin/Issue###` where Issue### is the branch name you wish to get from the remote. If git complains about what you're doing here, you may need to run `git fetch` first.
 * Build, run and test using the procedure used by your beamline.
