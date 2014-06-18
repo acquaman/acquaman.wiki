@@ -1,6 +1,6 @@
 The Acquaman project is big enough to require some formalization of responsibility but not so big as to require strict codification. If continued growth creates a situation that requires more strictly defined systems, we’ll cross that bridge when we come to it. Like other open source projects, Acquaman is a meritocracy where consensus and creativity are the desired avenues. However, to borrow from the Ubuntu governance page:
 
-“[I]t is not uncommon in the open-source world for there to be multiple good arguments, no clear consensus, and for arguments to divide communities rather than enrich them. The argument absorbs the energy that might otherwise have gone towards the creation of a solution. In many cases, there is no one 'right' answer, and what is needed is a decision more than a debate.”
+“[It] is not uncommon in the open-source world for there to be multiple good arguments, no clear consensus, and for arguments to divide communities rather than enrich them. The argument absorbs the energy that might otherwise have gone towards the creation of a solution. In many cases, there is no one 'right' answer, and what is needed is a decision more than a debate.”
 
 To this end, the Acquaman project recognizes two governance roles: a Project Team Leader and a Programming Team Leader.
 
