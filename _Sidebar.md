@@ -1,3 +1,6 @@
+## [About Acquaman](https://github.com/acquaman/acquaman/wiki/About-Acquaman)
+ - [Governance](https://github.com/acquaman/acquaman/wiki/Governance)
+
 ## [Git Workflow](https://github.com/acquaman/acquaman/wiki/Git-Workflow-with-Acquaman-Issues)
 - [Creating an Issue](https://github.com/acquaman/acquaman/wiki/Creating-an-Issue-in-github)
 - [Creating a Local Branch](https://github.com/acquaman/acquaman/wiki/Creating-a-Local-Branch-for-an-Issue)
