@@ -12,7 +12,7 @@ The first thing a team member should do when tackling an issue is to create a lo
 * Perform a clean build in QtCreator by right clicking the relevant project and selecting, clean, qmake then build.
 * Create a new local branch for your particular issue:
 `git checkout -b Issue###` where Issue### is the name of the issue you wish to work on.
-* Endure that you have been moved to the new branch you've created:
+* Ensure that you have been moved to the new branch you've created:
 `git branch`
 
 You will now be able to make changes to the local branch, without altering any other code in any other branches.
