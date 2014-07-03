@@ -12,5 +12,6 @@
 ## [Acquaman Overview](https://github.com/acquaman/acquaman/wiki/Overview-of-Acquaman)
 - [Coding Conventions](https://github.com/acquaman/acquaman/wiki/Acquaman-Coding-Conventions)
 - [Paradigms](https://github.com/acquaman/acquaman/wiki/Acquaman-Coding-Paradigms-and-Patterns)
+- [Beamline Deployment] (https://github.com/acquaman/acquaman/wiki/Beamline-Deployment)
 - Core Classes
 - Qt Creator
