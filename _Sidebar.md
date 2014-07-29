@@ -6,7 +6,7 @@
 - [Creating a Local Branch](https://github.com/acquaman/acquaman/wiki/Creating-a-Local-Branch-for-an-Issue)
 - [Committing Changes Locally](https://github.com/acquaman/acquaman/wiki/Committing-Changes-to-an-Issue-Branch)
 - [Remote Repository](https://github.com/acquaman/acquaman/wiki/Working-With-the-Remote-Acquaman-GitHub-Repository)
-- [Merging Tested Branches](https://github.com/acquaman/acquaman/wiki/Merging-A-Tested-Branch-Back-Into-the-Master)
+- [Creating pull requests]()
 - [Cleaning up Branches](https://github.com/acquaman/acquaman/wiki/Cleaning-Up-Local-and-Remote-Branches)
 
 ## [Acquaman Overview](https://github.com/acquaman/acquaman/wiki/Overview-of-Acquaman)
