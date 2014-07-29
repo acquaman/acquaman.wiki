@@ -5,5 +5,5 @@ Once an issue has been completed and sufficiently tested, it is necessary to bri
 - Move to the branch that you wish to merge, by selecting it from the drop down menu
 - Click the 'Compare, review, create a pull request' button
 - GitHub will automatically create the request to be merged back into the repository's default branch, which at this time is **master**, if you do not want the branch merged back into master, then click the **Edit** button, and change the base branch from **master** to whichever parent branch you wish to merge into.
-- Click the 'Create pull request' button.
+- Click the **Create pull request** button.
 
