@@ -11,4 +11,4 @@ In Acquaman, in general, issues should follow a general path:
 * Once the team member believes the issue to be fixed they mark the issue with the "Awaiting Testing" label in github
 * The team member can then pull this issue from the remote github repository and test it on the beamline. (see [Working With the Remote Acquaman GitHub Repository](https://github.com/acquaman/acquaman/wiki/Working-With-the-Remote-Acquaman-GitHub-Repository))
 * When confident that the changes have been sufficiently tested, the team member can create a pull request for the issue to be merged back into its parent. 
-* When convinced that the branch is working as expected in production the local and remote branches for the issue can be deleted. (see [Cleaning Up Local and Remote Branches](https://github.com/acquaman/acquaman/wiki/Cleaning-Up-Local-and-Remote-Branches))
+* When the branch has been in production for a sufficient length of time to be confident of its correctness, the branches can be deleted from the local and remote repositories. (see [Cleaning Up Local and Remote Branches](https://github.com/acquaman/acquaman/wiki/Cleaning-Up-Local-and-Remote-Branches))
