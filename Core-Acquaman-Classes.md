@@ -32,3 +32,6 @@ protected:
 ```
 
 **Note** Full documentation for these functions can be found in AMAction3
+
+All Actions operate on classes derived from AMActionInfo3, which each hold the persistent information on a scan and, being themselves AMDbObject derived, can store this information to the database.
+
