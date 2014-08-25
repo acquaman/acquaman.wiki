@@ -78,7 +78,7 @@ Calling:
 AMExporterOption* autoExporterOption = AMAppControllerSupport::createExporterOption(config);
 ```
 
-# Const Keyword
+## Const Keyword
 * Like Qt, Acquaman makes use of the const keyword	
 * Many classes have member functions that are declared 
 ```C++
@@ -89,7 +89,7 @@ This indicates that calling this function won’t make any changes to the instan
 
 **Note** The const keyword is pervasive: if a function returns a const pointer you can only call const functions on it
 
-# Const lValue References
+## Const lValue References
 As with Qt, many object values are passed to functions as const lValue references. This allows Qt to avoid unnecessary copying of parameters which represent potentially large data classes. As such class instances are often passed to functions with the argument format:
 ```C++
 void someFunction (const SomeClass& lValueRefToClass);
@@ -117,7 +117,7 @@ private:
 ```
 **Note** At the moment the version of Qt used for Acquaman does not inherently support the C++11 standard, as such move semantics (as defined in move constructors being passed rValue references) are not supported.
 
-# The Dangers of Default Copy Constructors
+## The Dangers of Default Copy Constructors
 As per the C++98/03 standard, most of the classes in Qt provide a copy constructor of the form:
 ```C++
 SomeClass(const SomeClass& other);
@@ -131,7 +131,7 @@ private:
     SomeNonCopyableClass& operator=(const SomeNonCopyableClass& other) {};
 };
 ```
-# Virtual Destructors
+## Virtual Destructors
 
 For all classes that are intended to be polymorphically deleted, it is necessary to mark the base class destructor as virtual. Failing to do so will invoke undefined behaviour.
 eg.
