@@ -131,3 +131,59 @@ private:
     SomeNonCopyableClass& operator=(const SomeNonCopyableClass& other) {};
 };
 ```
+# Virtual Destructors
+
+For all classes that are intended to be polymorphically deleted, it is necessary to mark the base class destructor as virtual. Failing to do so will invoke undefined behaviour.
+eg.
+```C++
+class NonVirtualBase {
+    // Constrcutor
+    NonVirtualBase();
+    // Copy Constructor
+    NonVirtualBase(const NonVirtualBase& other);
+    // NON VIRTUAL desctructor
+    ~NonVirtualBase();
+};
+
+class Derived : public NonVirtualBase {
+    // Constructor
+    Derived();
+    // Copy Constructor
+    Derived(const Derived& other);
+    // ~Derived();
+};
+```
+
+In this case initializing a Derived* and storing it in a NonVirtualBase*, then deleting it from this will cause undefined behaviour.
+```C++
+    NonVirtualBase b*;
+    b* = new Derived();
+    delete b;    // Undefined Behaviour!!
+```
+
+In order to fix this issue, the destructor of the base call needs to be marked virtual:
+```C++
+class VirtualBase {
+    // Constrcutor
+    VirtualBase();
+    // Copy Constructor
+    VirtualBase(const VirtualBase& other);
+    // VIRTUAL desctructor
+    virtual ~VirtualBase();
+};
+
+class Derived : public VirtualBase {
+    // Constructor
+    Derived();
+    // Copy Constructor
+    Derived(const Derived& other);
+    // ~Derived();
+};
+```
+
+In out updated example of VirtualBase above, the destructor of VirtualBase is marked as virtual, and thus calling the following code is valid:
+```C++
+    VirtualBase b*;
+    b* = new Derived();
+    delete b;    // Safe!!
+```
