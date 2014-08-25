@@ -88,11 +88,11 @@ This indicates that calling this function won’t make any changes to the instan
 * Acquaman also returns many const objects (or const pointers to objects) ~ This means that you can access some member, but you are not allowed to change it
 * As with Qt, many object values are passed to functions as const LValue references. This allows Qt to avoid unecessary copying of parameters passed by reference. As such class instances are often passed to functions with the argument format:
 ```C++
-void someFunction (const someClass& lValueRefToClass);
+void someFunction (const SomeClass& lValueRefToClass);
 ```
 Copying of lValueRefToClass will be avoided unless the operator overload = is called:
 ```C++
-void someFunction (const someClass& lValueRefToClass)
+void someFunction (const SomeClass& lValueRefToClass)
 {
     lValueRefToClass.isEmpty();  //This call to member function isEmpty does not prompt a copy
     memberVersionOfLValueToClass_ = lValueRefToClass;  //This calls operator = for someClass (usually performing a deep copy)
