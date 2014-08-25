@@ -64,6 +64,7 @@ someClass::someFunction() {
     // ...
 }
 ```
+* Use tabs for spacing (not spaces)
 
 ## Ordering of Access Modifier Groups in Classes
 In order to allow other team members to quickly find member variables or functions in a given class it is recommended to follow the ordering system:
