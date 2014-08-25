@@ -115,7 +115,7 @@ private:
     SomeOtherClass memberOtherClass_;
 };
 ```
-**Note** At the moment the version of Qt used for Acquaman does not inherently support the C++11 standard, as such move semantics (as defined in move constructors being passes rValue references) are not supported.
+**Note** At the moment the version of Qt used for Acquaman does not inherently support the C++11 standard, as such move semantics (as defined in move constructors being passed rValue references) are not supported.
 
 # The Dangers of Default Copy Constructors
 As per the C++98/03 standard, most of the classes in Qt provide a copy constructor of the form:
