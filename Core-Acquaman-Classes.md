@@ -57,6 +57,25 @@ AMDetector is an abstract class which is used to work with detectors on the beam
 
 AMAppController (and its derived classes, SGMAppController, VESPERSAppController, REIXSAppController etc.) represents the central controlling window in which Acquaman's GUI is run. All startup functions for a given instance of Acquaman are invoked in AMAppController. AMAppController itself inherits from AMDatamanAppController, which invokes all the startup methods which are required for all Acuqman instances (eg. database initializaton).
 
+## AMErrorMon
+As Acquaman framework programmers and users we try to do a good job of reporting errors to users and making them easy for us to diagnose after the fact. If there are places that things can go wrong, you should make
+a call to AMErrorMon to display this to the screen. By using a unique error code, the time to diagnose problems can be reduced from hours to seconds. AMErrorMon reports are split into different levels of severity:
+* Information ~ Simply provides an extra means of communicating information to the user
+* Alert ~ Warns the user that something may not be as they, or Acquaman expects. A detector is not connected, for instance
+* Serious ~ Something is definitely wrong. Should be displayed in a prominent way when you call it.
+* Debug ~ Used by a programmer when trying to diagnose an issue, and want a readout of a value at runtime
+Usually AMErrorMon codes are defined in an appropriate place (for example a header file for the class that is using them, or a namespace header that pertains to a group of classes, if multiple are to call it) and given some unique number:
+** SomeWidget.h **
+```C++
+#define AMBEAMLINE_IS_ON_FIRE 666666
+```
+this code can then be referred to in the class that includes SomeWidget.h
+```C++
+AMErrorMon::alert(this, AMBEAMLINE_IS_ON_FIRE, "I'd get my coat if I was you.");
+```
+
+
+
 
 
 
