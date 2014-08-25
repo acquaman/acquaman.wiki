@@ -30,11 +30,6 @@ Signals: <conceptNameChanged>
 eg.
 ```C++
 class ClassType{
-private:
-    // Member Variables:
-    int sumOfLengths_;
-    QString descriptionOfThings_;
-
 public:
     // Getters:
     int sumOfLengths();
@@ -48,8 +43,23 @@ signals:
     // Signals:
     void sumOfLengthsChanged();
     void descriptionOfThingsChanged();
+
+private:
+    // Member Variables:
+    int sumOfLengths_;
+    QString descriptionOfThings_;
 };
 ```
+## Ordering of Access Modifier Groups in Classes
+In order to allow other team members to quickly find member variables or functions in a given class it is recommended to follow the ordering system:
+
+* public:
+* signals:
+* public slots:
+* protected slots:
+* protected:
+* private slots:
+* private:
 
 ## Writing Widgets
 When writing widgets or any UI element team members should abide by the following guidelines:
