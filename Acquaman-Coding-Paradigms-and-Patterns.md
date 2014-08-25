@@ -98,8 +98,8 @@ Copying of lValueRefToClass will be avoided unless the operator overload = is ca
 ```C++
 void someFunction (const SomeClass& lValueRefToClass)
 {
-    lValueRefToClass.isEmpty();  //This call to member function isEmpty does not prompt a copy if isEmpty() preserves const'ness.
-    memberVersionOfLValueToClass_ = lValueRefToClass;  //This calls operator =() for someClass (usually performing a deep copy)
+    lValueRefToClass.isEmpty();  //This call to member function isEmpty does not prompt a copy. IsEmpty() can only be called if it specifies it is const ( bool SomeClass::isEmpty() const; )
+    memberVersionSomeClass_ = lValueRefToClass;  //This calls operator =() for someClass (usually performing a deep copy)
 }
 ```
 Copying will also be performed on any class which is stored as a member variable, and then returned through some getter:
