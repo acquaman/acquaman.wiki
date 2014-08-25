@@ -10,7 +10,7 @@ What follows are a few tips and tricks that people have noticed in Qt,  that ass
 * Refactor -
  Right clicking on a class definition, function definition, or variable name, and clicking 'Refactor' then 'Rename Symbol Under Cursor' will allow you to alter the name of that particular class, function or variable, where ever it occurs. 
 * Adding Definitions to Class Bodies from Headers -
- If you have a function (or, more likely, a whole bunch of functions) defined in a new class header, which don't yet have matching definitions in the cpp file, then right clicking the definition in the header, and clicking 'Refactor' then 'Add Definition in xxxxxx.cpp' will create you a function stub in the cpp file.
+ If you have a function (or, more likely, a whole bunch of functions) defined in a class header, which don't yet have matching definitions in the cpp file, then right clicking the definition in the header, and clicking 'Refactor' then 'Add Definition in xxxxxx.cpp' will create you a function stub in the cpp file.
 * Shifting Lines of Code Up and Down -
  If you wish to swap two lines of code, or just move a single line of code up or down a few lines, instead of cutting, and then pasting, it is possible to simply shift it. Put your cursor on the line you wish to move, then press SHIFT+CONTROL+UP to move the line up, or SHIFT+CONTROL+DOWN to move the line down. 
 * Commenting Out Blocks of Code -
