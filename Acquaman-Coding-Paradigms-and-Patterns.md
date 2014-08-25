@@ -133,7 +133,7 @@ private:
 ```
 ## Virtual Destructors
 
-For all classes that are intended to be polymorphically deleted, it is necessary to mark the base class destructor as virtual. Failing to do so will invoke undefined behaviour.
+For all classes that are intended to be polymorphically deleted, it is necessary to mark the base class destructor as virtual. Failing to do so will invoke undefined behaviour when deleting a derived class stored in a base class pointer.
 eg.
 ```C++
 class NonVirtualBase {
@@ -154,14 +154,14 @@ class Derived : public NonVirtualBase {
 };
 ```
 
-In this case initializing a Derived* and storing it in a NonVirtualBase*, then deleting it from this will cause undefined behaviour.
+In this case initializing a Derived* and storing it in a NonVirtualBase*, then deleting it from NonVirtualBase* will cause undefined behaviour.
 ```C++
     NonVirtualBase b*;
     b* = new Derived();
     delete b;    // Undefined Behaviour!!
 ```
 
-In order to fix this issue, the destructor of the base call needs to be marked virtual:
+In order to fix this issue, the destructor of the base class needs to be marked virtual:
 ```C++
 class VirtualBase {
     // Constrcutor
@@ -181,7 +181,7 @@ class Derived : public VirtualBase {
 };
 ```
 
-In out updated example of VirtualBase above, the destructor of VirtualBase is marked as virtual, and thus calling the following code is valid:
+In our updated example of VirtualBase above, the destructor of VirtualBase is marked as virtual, and thus calling the following code is valid:
 ```C++
     VirtualBase b*;
     b* = new Derived();
