@@ -17,4 +17,18 @@ In order to define a member variable that should be stored to the database, the 
 ```
 The above example will ensure that a text field is written to the database called Description
 
- 
+## AMAction
+Acquaman uses a [state machine](https://github.com/acquaman/acquaman/wiki/Acquaman-Coding-Paradigms-and-Patterns#state-machines) class to create and run workflow actions. Classes which define Actions must inherit from AMAction3, and implement the pure virtual functions defined therein:
+```C++
+public:
+	virtual bool hasChildren() const = 0;
+	virtual int numberOfChildren() const = 0;
+protected:
+	virtual void startImplementation() = 0;
+	virtual void pauseImplementation() = 0;
+	virtual void resumeImplementation() = 0;
+	virtual void cancelImplementation() = 0;	
+	virtual void skipImplementation(const QString &command) = 0;
+```
+
+**Note** Full documentation for these functions can be found in AMAction3
