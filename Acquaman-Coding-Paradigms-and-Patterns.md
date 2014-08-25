@@ -86,7 +86,11 @@ const QString name() const;
 ``` 
 This indicates that calling this function won’t make any changes to the instance you call it on	
 * Acquaman also returns many const objects (or const pointers to objects) ~ This means that you can access some member, but you are not allowed to change it
-* As with Qt, many object values are passed to functions as const LValue references. This allows Qt to avoid unecessary copying of parameters passed by reference. As such class instances are often passed to functions with the argument format:
+
+**Note** The const keyword is pervasive: if a function returns a const pointer you can only call const functions on it
+
+# Const lValue reference
+As with Qt, many object values are passed to functions as const LValue references. This allows Qt to avoid unnecessary copying of parameters which represent potentially large data classes. As such class instances are often passed to functions with the argument format:
 ```C++
 void someFunction (const SomeClass& lValueRefToClass);
 ```
@@ -99,4 +103,4 @@ void someFunction (const SomeClass& lValueRefToClass)
 }
 ```
 
-**Note** The const keyword is pervasive: if a function returns a const pointer you can only call const functions on it
+**Note** At the moment the version of Qt used for Acquaman does not inherently support the C++11 standard, as such move semantics (as defined in move constructors being passes rValue references are not supported)
