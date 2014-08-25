@@ -15,4 +15,4 @@
 - [Paradigms](https://github.com/acquaman/acquaman/wiki/Acquaman-Coding-Paradigms-and-Patterns)
 - [Beamline Deployment] (https://github.com/acquaman/acquaman/wiki/Beamline-Deployment)
 - Core Classes
-- Qt Creator
+- [Qt Creator] (https://github.com/acquaman/acquaman/wiki/Qt-Creator)
