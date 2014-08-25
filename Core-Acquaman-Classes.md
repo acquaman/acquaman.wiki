@@ -65,11 +65,12 @@ a call to AMErrorMon to display this to the screen. By using a unique error code
 * Serious ~ Something is definitely wrong. Should be displayed in a prominent way when you call it.
 * Debug ~ Used by a programmer when trying to diagnose an issue, and want a readout of a value at runtime
 Usually AMErrorMon codes are defined in an appropriate place (for example a header file for the class that is using them, or a namespace header that pertains to a group of classes, if multiple are to call it) and given some unique number:
-** SomeWidget.h **
+
+**SomeWidget.h**
 ```C++
 #define AMBEAMLINE_IS_ON_FIRE 666666
 ```
-this code can then be referred to in the class that includes SomeWidget.h
+this code can then be referred to in the class that includes **SomeWidget.h**
 ```C++
 AMErrorMon::alert(this, AMBEAMLINE_IS_ON_FIRE, "I'd get my coat if I was you.");
 ```
