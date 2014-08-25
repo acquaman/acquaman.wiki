@@ -2,7 +2,7 @@ As standard all Scientific Linux machines provided at the CLS come with Qt Creat
 
 What follows are a few tips and tricks that people have noticed in Qt,  that assist in development. Please feel free to add any useful tips you notice yourself.
 
-## Qt Creator Protips
+## Qt Creator Tips
 * Find Usages
  Right clicking on a given variable/class/function name, and clicking 'Find Usages' (or pressing CONTROL+SHIFT+U) will prompt Qt to perform a context search for all usages of that particular variable/class/function within the project. This can sometimes miss references signals/slots
 * Follow Symbol
