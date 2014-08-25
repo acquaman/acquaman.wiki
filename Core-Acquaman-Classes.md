@@ -36,6 +36,6 @@ protected:
 All Actions operate on classes derived from AMActionInfo3, which each hold the persistent information on a scan and, being themselves AMDbObject derived, can store this information to the database.
 
 Actions are started by calling their run() function, or created and then placed in the workflow in order to be run at a later time. 
-Some classes contain helper functions that create and return pre-created Actions, for example `AMAction3* CLSSIS3820Scaler::createStartAction()`, which 	
+Some classes contain helper functions that create and return pre-created Actions, for example `AMAction3* CLSSIS3820Scaler::createStartAction()`, which returns an action, and can be passed to a class which never needs to know anything about the CLSSIS3920Scaler class.	
 
 
