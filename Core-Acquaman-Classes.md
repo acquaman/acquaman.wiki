@@ -63,7 +63,8 @@ a call to AMErrorMon to display this to the screen. By using a unique error code
 * Information ~ Simply provides an extra means of communicating information to the user
 * Alert ~ Warns the user that something may not be as they, or Acquaman expects. A detector is not connected, for instance
 * Serious ~ Something is definitely wrong. Should be displayed in a prominent way when you call it.
-* Debug ~ Used by a programmer when trying to diagnose an issue, and want a readout of a value at runtime
+* Debug ~ Used by a programmer who is trying to diagnose an issue, and wants a readout of a value at runtime.
+
 Usually AMErrorMon codes are defined in an appropriate place (for example a header file for the class that is using them, or a namespace header that pertains to a group of classes, if multiple are to call it) and given some unique number:
 
 **SomeWidget.h**
