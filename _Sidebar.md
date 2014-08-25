@@ -14,5 +14,5 @@
 - [Coding Conventions](https://github.com/acquaman/acquaman/wiki/Acquaman-Coding-Conventions)
 - [Paradigms](https://github.com/acquaman/acquaman/wiki/Acquaman-Coding-Paradigms-and-Patterns)
 - [Beamline Deployment] (https://github.com/acquaman/acquaman/wiki/Beamline-Deployment)
-- Core Classes
+- [Core Classes] (https://github.com/acquaman/acquaman/wiki/Core-Acquaman-Classes)
 - [Qt Creator] (https://github.com/acquaman/acquaman/wiki/Qt-Creator)
