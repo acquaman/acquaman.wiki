@@ -102,6 +102,18 @@ void someFunction (const SomeClass& lValueRefToClass)
     memberVersionOfLValueToClass_ = lValueRefToClass;  //This calls operator =() for someClass (usually performing a deep copy)
 }
 ```
+Copying will also be performed on any class which is stored as a member variable, and then returned through some getter:
+
+```C++
+class SomeClass {
+public:
+    SomeOtherClass memberOtherClass() const {
+        return memberOtherClass_;    // This call will invoke the copy constructor for SomeOtherClass.
+    }
+
+private:
+    SomeOtherClass memberOtherClass_;
+};
 
 **Note** At the moment the version of Qt used for Acquaman does not inherently support the C++11 standard, as such move semantics (as defined in move constructors being passes rValue references) are not supported.
 
