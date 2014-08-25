@@ -38,4 +38,26 @@ All Actions operate on classes derived from AMActionInfo3, which each hold the p
 Actions are started by calling their run() function, or created and then placed in the workflow in order to be run at a later time. 
 Some classes contain helper functions that create and return pre-created Actions, for example `AMAction3* CLSSIS3820Scaler::createStartAction()`, which returns an action, and can be passed to a class which never needs to know anything about the CLSSIS3920Scaler class.	
 
+## AMControl
+
+AMControl is an interface class for any piece of equipment on the beamlines that can be read from, or possibly moved in some fashion (motors, pressure readers etc.). This class is subclassed by a number of AMPVControl classes, which provide the standard AMControl interface, but for EPICS PVs. 
+AMControls interface features such things as:
+* value()
+* units()
+* isConnected()
+etc.
+
+For a full definition of the AMControl interface, see the AMControl.h file.
+
+## AMDetector
+
+AMDetector is an abstract class which is used to work with detectors on the beamline from which you wish to acquire data. Most detectors have their own derived class which implements the methods specified in AMDetector (see AMXRFDetector,VESPERSFourElementVortexDetector, CLSBasicScalerChannelDetector). This interface is generally used as a model to be visualized in some form (eg. a widget to readout the data in a human comprehensible form) or within the scan engine itself, to collect data.
+
+## AMAppController
+
+AMAppController (and its derived classes, SGMAppController, VESPERSAppController, REIXSAppController etc.) represents the central controlling window in which Acquaman's GUI is run. All startup functions for a given instance of Acquaman are invoked in AMAppController. AMAppController itself inherits from AMDatamanAppController, which invokes all the startup methods which are required for all Acuqman instances (eg. database initializaton).
+
+
+
+
 
