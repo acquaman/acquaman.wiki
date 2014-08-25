@@ -89,8 +89,8 @@ This indicates that calling this function won’t make any changes to the instan
 
 **Note** The const keyword is pervasive: if a function returns a const pointer you can only call const functions on it
 
-# Const lValue reference
-As with Qt, many object values are passed to functions as const LValue references. This allows Qt to avoid unnecessary copying of parameters which represent potentially large data classes. As such class instances are often passed to functions with the argument format:
+# Const lValue References
+As with Qt, many object values are passed to functions as const lValue references. This allows Qt to avoid unnecessary copying of parameters which represent potentially large data classes. As such class instances are often passed to functions with the argument format:
 ```C++
 void someFunction (const SomeClass& lValueRefToClass);
 ```
@@ -98,9 +98,9 @@ Copying of lValueRefToClass will be avoided unless the operator overload = is ca
 ```C++
 void someFunction (const SomeClass& lValueRefToClass)
 {
-    lValueRefToClass.isEmpty();  //This call to member function isEmpty does not prompt a copy
-    memberVersionOfLValueToClass_ = lValueRefToClass;  //This calls operator = for someClass (usually performing a deep copy)
+    lValueRefToClass.isEmpty();  //This call to member function isEmpty does not prompt a copy if isEmpty() preserves const'ness.
+    memberVersionOfLValueToClass_ = lValueRefToClass;  //This calls operator =() for someClass (usually performing a deep copy)
 }
 ```
 
-**Note** At the moment the version of Qt used for Acquaman does not inherently support the C++11 standard, as such move semantics (as defined in move constructors being passes rValue references are not supported)
+**Note** At the moment the version of Qt used for Acquaman does not inherently support the C++11 standard, as such move semantics (as defined in move constructors being passes rValue references) are not supported.
