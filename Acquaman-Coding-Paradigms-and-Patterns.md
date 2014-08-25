@@ -177,7 +177,8 @@ class Derived : public VirtualBase {
     Derived();
     // Copy Constructor
     Derived(const Derived& other);
-    // ~Derived();
+    // Destructor
+    ~Derived();
 };
 ```
 
