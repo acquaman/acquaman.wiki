@@ -50,6 +50,21 @@ private:
     QString descriptionOfThings_;
 };
 ```
+* Use K&R Style braces (that is, opening brace for classes and functions live on the same line as the definition, with the ending brace being on its own line):
+
+```C++
+class someClass {
+public:
+    void someFunction();
+};
+```
+
+```C++
+someClass::someFunction() {
+    // ...
+}
+```
+
 ## Ordering of Access Modifier Groups in Classes
 In order to allow other team members to quickly find member variables or functions in a given class it is recommended to follow the ordering system:
 
