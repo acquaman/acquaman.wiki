@@ -1,5 +1,7 @@
 This page defines a few known 'gotchas' that can be encountered when programming C++, as well as a few tips that can help avoid them. In general the format of this page will start each section with a 'short version' and then an explanation as to why this particular piece of advice stands.
 
+This page currently applies to code written in the C++98/03 standard (as Acquaman is)
+
 ## The Dangers of Default Copy Constructors
 
 ### Short Version
