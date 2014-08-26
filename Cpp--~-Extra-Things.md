@@ -74,8 +74,8 @@ class Derived : public NonVirtualBase {
 
 In this case initializing a Derived* and storing it in a NonVirtualBase*, then deleting it from NonVirtualBase* will cause undefined behaviour.
 ```C++
-    NonVirtualBase b*;
-    b* = new Derived();
+    NonVirtualBase* b;
+    b = new Derived();
     delete b;    // Undefined Behaviour!!
 ```
 
@@ -102,8 +102,8 @@ class Derived : public VirtualBase {
 
 In our updated example of VirtualBase above, the destructor of VirtualBase is marked as virtual, and thus calling the following code is valid:
 ```C++
-    VirtualBase b*;
-    b* = new Derived();
+    VirtualBase* b;
+    b = new Derived();
     delete b;    // Safe!!
 ```
 ## Explicit Constructors
