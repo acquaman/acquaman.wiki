@@ -22,7 +22,7 @@ SomeClass& operator=(const SomeClass& other);
 ```
 
 ### Why?
-Copy constructors, and overloads of operator =() are useful in many instances, and are referred to by the compiler in many instances, even if they are never explicitly called in code. For example:
+Copy constructors, and overloads of operator =() are useful in many instances, and are referred to by the compiler in many situations, even if they are never explicitly called in code. For example:
 ```C++
 class SomeClass {
 public:
