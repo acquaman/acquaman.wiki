@@ -1,6 +1,25 @@
 This page defines a few known 'gotchas' that can be encountered when programming C++, as well as a few tips that can help avoid them. In general the format of this page will start each section with a 'short version' and then an explanation as to why this particular piece of advice stands.
 
 ## The Dangers of Default Copy Constructors
+
+### Short Version
+Always define a copy constructor of the format:
+```C++
+SomeClass(const SomeClass& other);
+```
+and a operator=() overload, of the format:
+```C++
+SomeClass& operator=(const SomeClass& other);
+```
+... which both result in a deep clone of SomeClass being created and returned.
+If you wish for a class to not be copyable, move its copy constructor and operator=() overload into the private access group:
+```C++
+private:
+SomeClass(const SomeClass& other);
+SomeClass& operator=(const SomeClass& other);
+```
+
+### Why?
 As per the C++98/03 standard, most of the classes in Qt provide a copy constructor of the form:
 ```C++
 SomeClass(const SomeClass& other);
