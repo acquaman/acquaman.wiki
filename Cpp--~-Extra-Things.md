@@ -11,7 +11,7 @@ and a operator=() overload, of the format:
 ```C++
 SomeClass& operator=(const SomeClass& other);
 ```
-... which both result in a deep clone of SomeClass being created and returned.
+... which both result in a deep clone of SomeClass being created (and returned in the case of operator=()).
 If you wish for a class to not be copyable, move its copy constructor and operator=() overload into the private access group:
 ```C++
 private:
