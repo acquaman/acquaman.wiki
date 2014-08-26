@@ -103,6 +103,12 @@ In our updated example of VirtualBase above, the destructor of VirtualBase is ma
     delete b;    // Safe!!
 ```
 ## Explicit Constructors
+
+### Short Version
+
+Always mark constructors that take a single argument (but are not copy constructors) with the explicit keyword, especially if the argument is of a primitive type.
+
+### Why?
 Often, both within Qt and Acquaman, constructors will be marked as explicit. This is a keyword used to prevent bugs which can be very hard to track down. In essence the explicit keyword stops the implicit conversion from the argument type, to the constructor's class type.
 
 Okay, so take the example where we have a class, with a constructor that takes a primitive type as an argument, and is **not** marked as explicit:
