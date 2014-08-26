@@ -34,7 +34,7 @@ private:
 ```
 The two return statements in the getter for memberOtherClass_ both actually perform the same function (though the second simply does so explicitly rather than implicitly). SomeOtherClass's copy constructor is invoked either way. 
 
-It might then be logical to assume that if wish a class to not be copyable, we simply omit the copy constructor, and operator=() overload. Unfortunately this is not the case (although Qt does provide a measure of protection in this case if you're within it's class hierarchy). The C++ standard states that if no copy constructor is provided for a class, a default copy constructor is assumed, which will simply perform a shallow copy of all member variables.
+It might then be logical to assume that if we wish a class to not be copyable, we simply omit the copy constructor, and operator=() overload. Unfortunately this is not the case (although Qt does provide a measure of protection in this case if you're within it's class hierarchy). The C++ standard states that if no copy constructor is provided for a class, a default copy constructor is assumed, which will simply perform a shallow copy of all member variables. This will mean that any pointer variables in the copied version of the class will still point to the same address as those in the original. 
 
 ## Virtual Destructors
 
