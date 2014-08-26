@@ -3,7 +3,7 @@ This page defines a few known 'gotchas' that can be encountered when programming
 ## The Dangers of Default Copy Constructors
 
 ### Short Version
-Always define a copy constructor of the format:
+For a new class always define a copy constructor of the format:
 ```C++
 SomeClass(const SomeClass& other);
 ```
@@ -20,19 +20,22 @@ SomeClass& operator=(const SomeClass& other);
 ```
 
 ### Why?
-As per the C++98/03 standard, most of the classes in Qt provide a copy constructor of the form:
+Copy constructors, and overloads of operator =() are useful in many instances, and are referred to by the compiler in many instances, even if they are never explicitly called in code. For example:
 ```C++
-SomeClass(const SomeClass& other);
-```
-This constructor is intended to perform the necessary operations required to instantiate a deep copy of SomeClass other. Usually it will perform a value copy of all member variables, and recursively deep copy all the member classes by calling their copy constructors (assuming they also allow deep copies). The compiler will automatically make use of copy constructors in a lot of instances, even if they are never explicitly called in code. It is easy to assume that if we require that a class not be copyable in this fashion, then we simply provide no copy constructor, however the C++ standard states that all classes have an assumed implicit copy constructor, which will simply perform a shallow copy of all contained variables (i.e. pointers contained in the created copy will point to the same address as that in passed other).
-As such, for all classes a copy constructor should be provided. If you require a class to not be copyable, then it is necessary to overload the operator=() and provide a copy constructor, but place them under the private access group:
-```C++
-class SomeNonCopyableClass {
+class SomeClass {
+public:
+    SomeOtherClass memberOtherClass() const {
+        return memberOtherClass_;    // Will still call the copy constructor of SomeOtherClass, passing memberOtherClass_ as the 'other' variable
+        // return SomeOtherClass(memberOtherClass_); // Explicit call to SomeOtherClass copy constructor
+    }
 private:
-    SomeNonCopyableClass(const SomeNonCopyableClass& other) {};
-    SomeNonCopyableClass& operator=(const SomeNonCopyableClass& other) {};
+    SomeOtherClass memberOtherClass_;
 };
 ```
+The two return statements in the getter for memberOtherClass_ both actually perform the same function (though the second simply does so explicitly rather than implicitly). SomeOtherClass's copy constructor is invoked either way. 
+
+It might then be logical to assume that if wish a class to not be copyable, we simply omit the copy constructor, and operator=() overload. Unfortunately this is not the case (although Qt does provide a measure of protection in this case if you're within it's class hierarchy). The C++ standard states that if no copy constructor is provided for a class, a default copy constructor is assumed, which will simply perform a shallow copy of all member variables.
+
 ## Virtual Destructors
 
 For all classes that are intended to be polymorphically deleted, it is necessary to mark the base class destructor as virtual. Failing to do so will invoke undefined behaviour when deleting a derived class stored in a base class pointer.
