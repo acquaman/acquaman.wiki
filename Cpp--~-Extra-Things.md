@@ -44,9 +44,9 @@ Public destructors for any class that is derived from should be marked as virtua
 
 ### Why?
 In fact, the short version of this could be a little longer:
-``
+```
 A base class destructor should be either public and virtual, or protected and nonvirtual. - Herb Sutter
-``
+```
 ...and a more in depth analysis of virtual classes than I could ever provide can be found [here](http://www.gotw.ca/publications/mill18.htm)
 
 For Acquaman, however, it is sufficient to say that for all classes that are intended to be polymorphically deleted, it is necessary to mark the base class destructor as virtual. Failing to do so will invoke undefined behaviour when deleting a derived class stored in a base class pointer.
