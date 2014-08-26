@@ -188,3 +188,29 @@ In our updated example of VirtualBase above, the destructor of VirtualBase is ma
     b* = new Derived();
     delete b;    // Safe!!
 ```
+## Explicit Constructors
+Often, both within Qt and Acquaman, constructors will be marked as explicit. This is a keyword used to prevent bugs which can be very hard to track down. In essence the explicit keyword stops the implicit conversion from the argument type, to the constructor's class type.
+
+Okay, so take the example where we have a class, with a constructor that takes a primitive type as an argument, and is **not** marked as explicit:
+```C++
+class SomeClass {
+public:
+    SomeClass(int i); /// Not marked as explicit!
+};
+```
+then imagine we have two other headers, somewhere else in system, each of which defines a function "doSomething", one taking an integer argument, and the other a SomeClass argument:
+**Header1.h*
+```C++
+void doSomething(const SomeClass& someClass) { [...] }
+```
+*Header2.h*
+```C++
+void doSomething(int i) { [...] }
+```
+Then, in a final section of code somewhere else, a call is made to doSomething with an integer argument:
+```C++
+doSomething(10);
+```
+
+Imagine then that I want to remove the doSomething(int) function (possibly without ever realizing that a SomeClass version exists), I expect that if I comment out the int version, then compile, I should get compile time errors indicating all the places which doSomething(int) is called. Unfortunately the implicit conversion constructor of SomeClass prevents this happening. The compiler, no longer finding a straight version of soSomething which takes an int argument, will see if it can find another version somewhere else that it can meet the type requirements for by performing an implicit cast (incidentally it is only allowed to perform one of these, but in our example, one is enough). The compiler will implicitly call the constructor of SomeClass which takes the integer argument, and then pass the result to doSomething(const SomeClass& someClass). Not what we intended at all, and in large code bases, potentially pretty difficult to understand why. In this case, the problem can be solved simply by marking any constructor that takes a single argument (or a single non default argument) with the explicit keyword, especially if that argument type is primitive (int, double, etc.)
+
