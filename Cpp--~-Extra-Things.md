@@ -34,10 +34,15 @@ private:
 ```
 The two return statements in the getter for memberOtherClass_ both actually perform the same function (though the second simply does so explicitly rather than implicitly). SomeOtherClass's copy constructor is invoked either way. 
 
-It might then be logical to assume that if we wish a class to not be copyable, we simply omit the copy constructor, and operator=() overload. Unfortunately this is not the case (although Qt does provide a measure of protection in this case if you're within it's class hierarchy). The C++ standard states that if no copy constructor is provided for a class, a default copy constructor is assumed, which will simply perform a shallow copy of all member variables. This will mean that any pointer variables in the copied version of the class will still point to the same address as those in the original. 
+It might then be logical to assume that if we wish a class to not be copyable, we simply omit the copy constructor, and operator=() overload. Unfortunately this is not the case (although Qt does provide a measure of protection in this case if you're within it's class hierarchy). The C++ standard states that if no copy constructor is provided for a class, a default copy constructor is assumed, which will simply perform a shallow copy of all member variables. This will mean that any pointer variables in the copied version of the class will still point to the same address as those in the original. Therefore, if we wish to ensure that a class is never copied, we move its operator=() and copy constructor to the private access modifier group. This will ensure that, though the function will be located during overload resolution, the compiler will produce an error doing the access modifier check.
 
 ## Virtual Destructors
 
+### Short Version
+
+Public destructors for any class that is derived from should be marked as virtual
+
+### Why?
 For all classes that are intended to be polymorphically deleted, it is necessary to mark the base class destructor as virtual. Failing to do so will invoke undefined behaviour when deleting a derived class stored in a base class pointer.
 eg.
 ```C++
