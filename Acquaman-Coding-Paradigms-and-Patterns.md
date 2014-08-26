@@ -199,11 +199,12 @@ public:
 };
 ```
 then imagine we have two other headers, somewhere else in system, each of which defines a function "doSomething", one taking an integer argument, and the other a SomeClass argument:
-**Header1.h*
+
+**Header1.h**
 ```C++
 void doSomething(const SomeClass& someClass) { [...] }
 ```
-*Header2.h*
+**Header2.h**
 ```C++
 void doSomething(int i) { [...] }
 ```
