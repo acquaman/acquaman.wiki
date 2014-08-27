@@ -96,7 +96,7 @@ When writing widgets or any UI element team members should abide by the followin
 
 **Okay**
 ```C++
-    // A function to do somethings. The things it does are not needed any more, so it has been commented out
+    // A function to do some things. The things it does are not needed any more, so it has been commented out
     // void doSomething();
 ```
 
