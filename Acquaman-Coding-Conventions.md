@@ -87,3 +87,17 @@ When writing widgets or any UI element team members should abide by the followin
 ## Comments
 * Use Doxygen style comments on all functions and members in header files `(/// or /!* */)`
 * Use additional regular comments in cpp file to explain complex details `(// or /* */)`
+* When writing comments, ensure that semicolons are only included if the comment is intended to comment out a line of code.
+
+**Wrong**
+```C++
+    // I once took an English elective; semi colons are fun!
+```
+
+**Okay**
+```C++
+    // A function to do somethings. The things it does are not needed any more, so it has been commented out
+    // void doSomething();
+```
+
+Doing so allows us to run code clean ups on commented out code periodically, by doing a regex search. Including semicolons in commends means a lot of false positives.
