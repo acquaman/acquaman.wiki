@@ -100,4 +100,4 @@ When writing widgets or any UI element team members should abide by the followin
     // void doSomething();
 ```
 
-Doing so allows us to run code clean ups on commented out code periodically, by doing a regex search. Including semicolons in commends means a lot of false positives.
+Doing so allows us to run code clean ups on commented out code periodically, by doing a regex search. Including semicolons in comments which are not code means a lot of false positives.
