@@ -1,7 +1,7 @@
 The Acquaman group typically meets each Monday, around 11am, in order to update each other on the progress of tasks, and plans for the week. This meeting also involves the group performing complexity estimates for new issues created since the last meeting, as well as post closing estimates for the complexity of completed issues.
 
 ## Estimating Complexities
-Each new issue that arises in a week, and is posted onto github, is given a estimate by the group as to how complex they estimate the issue to be. Complexities are also given after the fact for any closed and merged issue, allowing the team to assess what kinds of issues prove to be more complex than initially imagined.
+Each new issue that arises in a week, and is posted onto github, is given an estimate by the group as to how complex they estimate the issue to be. Complexities are also given after the fact for any closed and merged issue, allowing the team to assess what kinds of issues prove to be more complex than initially imagined.
 ### Complexities for Issues are as follows:
 * Complexity 1 - A trivial change
 * Complexity 2 - Slightly more difficult. Involves a bit of searching first to find, or a trivial redesign
