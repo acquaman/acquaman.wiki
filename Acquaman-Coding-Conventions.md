@@ -91,7 +91,7 @@ When writing widgets or any UI element team members should abide by the followin
 
 **Wrong**
 ```C++
-    // I once took an English elective; semi colons are fun!
+    // I once took an English course; semi colons are fun!
 ```
 
 **Okay**
