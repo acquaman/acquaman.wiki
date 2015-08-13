@@ -20,7 +20,7 @@ Each of these PVs is given a unique name, which also follows a standard format:
 
 ### 1.3 EPICS field types
 Each of these types are created using one of two of EPICs' standard field types:
-- **ao** ~ Analog output. Used for storing out double values.
+- **ao** ~ Analog output. Used for storing double values.
 - **mbbi** ~ Multi bit binary input. Used for representing an enumeration.
 
 **NOTE:** There are many more EPICs field types, and information for them can be found [here](http://www.aps.anl.gov/epics/EpicsDocumentation/AppDevManuals/RecordRef/Recordref-3.html)
