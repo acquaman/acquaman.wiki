@@ -4,5 +4,5 @@ There are several aspects to interfacing with EPICs, so not all of the following
 
 Information on each of these aspects can be located at the following pages:
 - [Creating a softIoc](https://github.com/acquaman/acquaman/wiki/Creating-a-SoftIoc)
-- [Acquaman PV classes](wip)
-- [Creating a PV coordinator](wip)
+- [Acquaman PV classes](https://github.com/acquaman/acquaman/wiki/Acquaman-PV-Classes)
+- [Creating a PV coordinator](https://github.com/acquaman/acquaman/wiki/Creating-a-PV-Coordinator)
