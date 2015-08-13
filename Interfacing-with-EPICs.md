@@ -111,3 +111,56 @@ record( mbbi, "HXPD1611-4-I10-01:X:status" )
 }
 ```
 *A status PV which can take on the values MOVE DONE, MOVE ACTIVE, AT LIMIT, FORCED STOP and ERROR*
+
+#### 1.1.4 A Full PV Example
+Therefore for a PV which is to have a setpoint, feedback and status the db file would contain the following:
+```
+record( ao, "HXPD1611-4-I10-01:Z:mm" )
+{
+        field( VAL, "0" )
+        field( DRVH, "6.5001" )
+        field( DRVL, "-6.5001" )
+        field( EGU, "mm" )
+        field( MDEL, "-1" )
+}
+record( ao, "HXPD1611-4-I10-01:Z:mm:fbk" )
+{
+        field( VAL, "0" )
+        field( EGU, "mm" )
+}
+record( mbbi, "HXPD1611-4-I10-01:Z:status" )
+{
+        field( VAL, "0" )
+        field( ZRST, "MOVE DONE" )
+        field( ZRVL, "0x00" )
+        field( ONST, "MOVE ACTIVE" )
+        field( ONVL, "0x01" )
+        field( TWST, "AT LIMIT" )
+        field( TWVL, "0x02" )
+        field( THST, "FORCED STOP" )
+        field( THVL, "0x03" )
+        field( FRST, "ERROR" )
+        field( FRVL, "0x04" )
+}
+```
+**NOTE:** A single db file could contain multiple records for related PVs (in this above example it could also contain the X, Y, U, V and W fields for the hexapod also).
+
+### 1.2 Running the SoftIoc
+Now that a database file has been created it is possible to host that PV over the network by invoking the epics softIoc command with the -d parameter and the db filename:
+```
+softIoc -d BL1611-ID-1-HexapodAddon.db
+```
+The PVs contained within the db file will then be available for the length of time which the softIoc process is active. 
+
+#### 1.2.1 A Note on the EPICs Gateway
+Access to the PVs served by the softIoc are available across VLans, however when moving from one VLan to the next it has to cross an EPICs gateway. Passing through the EPICs gateway introduces an additional point of failure, and as such it is highly recommended to host the PVs from within the VLan from which they are likely to be accessed.
+
+### 1.3 Testing the PVs
+Testing of PVs can be done with the caget, caput and camonitor commands.
+
+| Command | Description | Example |
+|---------|-------------|---------|
+| caget | Obtain the value stored in the provided PV | `caget HXPD1611-4-I10-01:Z:mm` - Obtain the value stored in the provided PV |
+| caput | Writes a value to the provided PV | `caput HXPD1611-4-I10-01:Z:mm 0.5` - Write the value of 0.5 to the provided PV |
+| camonitor | Listens for changes to the provided PV | `camonitor HXPD1611-4-I10-01:Z:mm:status` - Outputs the altered value of the provided PV each time it changes |
+
