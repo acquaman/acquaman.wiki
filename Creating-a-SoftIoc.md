@@ -32,8 +32,9 @@ The analog output field stores a double precision floating point value, which ca
 |------|-------------|---------|
 | VAL | Value field. Stores the actual double value. Takes the default value to which the field will be initialized on starting the softIoc. |  `field( VAL, "0" )` - A VAL field which will be initialized to 0 |
 | DRVH | Drive high. A ceiling value for the VAL field. Writing a higher value than this to the VAL field will cause it to take on the value of DRVH | `field( DRVH, "17.0001")` - A DRVH field which will be initialized to 17.0001. |
-| DRVL | Drive low. A floor value for the VAL field. Writing a lower value than this to the VAL field will cause it to take on the value of DRVL | `field( DRVL, "-17.0001")` - A DRVL field which will be initialized to -17.0001. |
+| DRVL | Drive low. A floor value for the VAL field. Writing a lower value than this to the VAL field will cause it to take on the value of DRVL | `field( DRVL, "-17.0001" )` - A DRVL field which will be initialized to -17.0001. |
 | EGU | Engineering units. Denotes the units in which the VAL field is measured | `field( EGU "mm" )` - An EGU field which will be initialized to mm. |
+| MDEL | Signaling behaviour. A value of -1 indicates that a signal to indicate editing should be emitted even when the same value has been written. This should be included in all records | `field( MDEL, "-1" )` |
 
 Analog output records for the setpoint and feedback can therefore be created with the following format:
 ```
