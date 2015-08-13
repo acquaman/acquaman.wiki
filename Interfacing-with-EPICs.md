@@ -51,4 +51,63 @@ record( ao, "HXPD1611-4-I10-01:Z:mm" )
         field( MDEL, "-1" )
 }
 ```
-* A setpoint record for a PV with the name `HXPD1611-4-I10-01:X:mm` which will be initialized with a VAL of 0, a DRVH of 6.5001, a DRVL of -6.5001, EGUs of mm and ....*
+*A setpoint record for a PV with the name `HXPD1611-4-I10-01:X:mm` which will be initialized with a VAL of 0, a DRVH of 6.5001, a DRVL of -6.5001, EGUs of mm and ....*
+
+```
+record( ao, "HXPD1611-4-I10-01:Z:mm:fbk" )
+{
+        field( VAL, "0" )
+        field( EGU, "mm" )
+}
+```
+*A feedback record for a PV with the name 'HXPD1611-4-I10-01"x"mm:fbk` which will be initialized with a VAL of 0 and EGUs of mm.*
+
+##### 1.1.3.2 Multi Bit Binary Output Fields
+The mbbi fields store a set of enumerated values which the field can take, and the string equivalents which these values represent. It contains a number of sub-field types, including:
+
+| Type | Description | Example |
+|------|-------------|---------|
+| VAL | Value. The value which the enumerator currently stores. | `field( VAL, "0" )` - A VAL field which will be initialized to 0 |
+| ZRST | Zero String. The string which a value of zero represents. | `field( ZRST, "MOVE DONE" )` - A ZRST field which denotes that the ZRVL field corresponds to the string "MOVE DONE". |
+| ZRVL | Zero Value. The value which the zeroth enumerated value corresponds with, in hexadecimal | `field( ZRVL, "0x00" )` - A ZRVL field which indicates that the zeroth position of the enumerator corresponds with the value 0. |
+|  
+
+Each of these nString and nValue fields are repeated up until 15, allowing for a maximum enumeration of 16 different values which the field can take. The names of these fields are as follows:
+
+| Value Field Name | String Field Name | Enumeration Position |
+|------------------|-------------------|----------------------|
+| ZRVL | ZRST | Zero |
+| ONVL | ONST | One |
+| TWVL | TWST | Two |
+| THVL | THST | Three |
+| FRVL | FRST | Four |
+| FVVL | FVST | Five |
+| SXVL | SXST | Six |
+| SVVL | SVST | Seven |
+| EIVL | EIST | Eight |
+| NIVL | NIST | Nine |
+| TEVL | TEST | Ten |
+| ELVL | ELST | Eleven |
+| TVVL | TVST | Twelve |
+| TTVL | TTST | Thirteen |
+| FTVL | FTST | Fourteen |
+| FFVL | FFST | Fifteen |
+
+mbbi records can therefore be created for the status PV with the following format:
+```
+record( mbbi, "HXPD1611-4-I10-01:X:status" )
+{
+        field( VAL, "0" )
+        field( ZRST, "MOVE DONE" )
+        field( ZRVL, "0x00" )
+        field( ONST, "MOVE ACTIVE" )
+        field( ONVL, "0x01" )
+        field( TWST, "AT LIMIT" )
+        field( TWVL, "0x02" )
+        field( THST, "FORCED STOP" )
+        field( THVL, "0x03" )
+        field( FRST, "ERROR" )
+        field( FRVL, "0x04" )
+}
+```
+*A status PV which can take on the values MOVE DONE, MOVE ACTIVE, AT LIMIT, FORCED STOP and ERROR*
