@@ -5,3 +5,7 @@ Issues and Pull Requests will be discussed separately, as they have slightly dif
 ![Example Burndown Chart](https://dl.dropboxusercontent.com/s/k5k5mooqir6hv5c/Screen%20Shot%202015-08-28%20at%209.51.55%20AM.png?dl=0)
 
 This way we can see how projects are going and be able to make smart decisions about whether to apply more or less  resources.  It also helps provide sanity checks on whether or not a project is too ambitious, starting to get scope creep, or if aspects of the project were mis-estimated.
+
+--------------------
+
+As a project management tool, ZenHub provides what they call _Boards_.  _Boards_ provide several _Pipelines_ that are used to organize issues allowing quick analysis of the state of various tasks.
