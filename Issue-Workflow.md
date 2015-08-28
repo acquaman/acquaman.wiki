@@ -1,4 +1,4 @@
-The following page details the life-cycle of a GitHub issue and how it ideally moves through the Boards provided by ZenHub.  Boards provide several _Pipelines_ that are used to organize issues allowing quick analysis of the state of various tasks.  In general, an issue will start in _New Issues_ and will always move to right along the board until it finally ends in _Closed_.  Although there are always exceptions, the general path an issue should take is _New Issues_, _Backlog_, _To Do_, _In Progress_, _Closed_.  All the pipelines will be outlined on their intended function and how issues move in and out below.
+The following page details the life-cycle of a GitHub issue and how it ideally moves through the Boards provided by ZenHub.  In general, an issue will start in _New Issues_ and will always move to right along the board until it finally ends in _Closed_.  Although there are always exceptions, the general path an issue should take is _New Issues_, _Backlog_, _To Do_, _In Progress_, _Closed_.  All the pipelines will be outlined on their intended function and how issues move in and out below.
 
 -----------------------
 #### New Issues
