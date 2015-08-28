@@ -3,6 +3,7 @@
  - [Weekly Meeting](https://github.com/acquaman/acquaman/wiki/Acquaman-Weekly-Meeting)
 
 ## [GitHub/ZenHub Workflow](https://github.com/acquaman/acquaman/wiki/GitHub-ZenHub-Workflow)
+- [Issue Workflow](https://github.com/acquaman/acquaman/wiki/Issue-Workflow)
 
 ## [Git Workflow](https://github.com/acquaman/acquaman/wiki/Git-Workflow-with-Acquaman-Issues)
 - [Creating an Issue](https://github.com/acquaman/acquaman/wiki/Creating-an-Issue-in-github)
