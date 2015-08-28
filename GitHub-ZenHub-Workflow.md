@@ -9,3 +9,7 @@ This way we can see how projects are going and be able to make smart decisions a
 --------------------
 
 As a project management tool, ZenHub provides what they call _Boards_.  _Boards_ provide several _Pipelines_ that are used to organize issues allowing quick analysis of the state of various tasks.
+
+Issues and pull requests are also assigned _Estimates_ as a way of showing how complex a task is expected.  Complexity is not a straight forward concept as it roughly maps to conceptual difficulty, implementation difficulty, and testability as a single aggregate number (an example of what an issue will look like in ZenHub is shown below).  For the purposes of this project we use the values _1, 2, 3, 5, 8, 13, 21, 40_.  It is important recognize that all issues that are assigned a _13, 21, and 40_ are not meant to be worked on as is and will be decomposed into smaller issues before being worked on.
+
+![Issue in a board](https://dl.dropboxusercontent.com/s/482ikexhem3vm89/Screen%20Shot%202015-08-28%20at%202.12.07%20PM.png?dl=0)
