@@ -33,6 +33,7 @@ Function: Holds all issues that should be worked on by the team based on project
 Issues move into this pipeline when their priority shifts such that they should be worked on in the short term.  
 Issues move out of this pipeline when a developer takes ownership of the issue to work on and assigns themselves to the issue (via GitHub).
 
+_Note: There should be no issues with a complexity of 13, 21, or 40 in this pipeline.  Those issues have been deemed to complicated and should be split up into smaller issues of complexity 1, 2, 3, 5, 8 so that no one gets stuck working on issues for weeks on end._
 -----------------------
 #### In Progress
 
