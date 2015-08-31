@@ -57,7 +57,7 @@ Issues leave the pipeline once the task is completed.  Once completed, the devel
 -----------------------
 #### Closed
 
-Function: Holds all completed issues.  Issues that move here will be retrospected to redo the complexity analysis to take into account how difficult the task.  Assuming the issue has been completed via normal means it should contain the following pieces of information:
+Function: Holds all completed issues.  Issues that move here will be retrospected to redo the complexity analysis to take into account how difficult the task ended up being.  Assuming the issue has been completed via normal means it should contain the following pieces of information:
 
 - Complexity estimate.
 - A time estimate on how long it took to complete in the style of _Time Estimate: X minutes/hours/days_.
