@@ -1,6 +1,6 @@
 By default acquaman is configured to build in the environment of SL5.4 OPIs at the CLS. To build elsewhere a user configuration file will need to be created, and placed within the root acquaman folder eg.(/home/code/acquaman). This file must be called **AMBuildConfig.pri**.
 
-** NOTE: ** This file should be added to the user's .gitignore file, to prevent the user pushing their individual config up to origin.
+**NOTE:** This file should be added to the user's .gitignore file, to prevent the user pushing their individual config up to origin.
 
 ## Available Configuration Options
 This file may contain any of the following options. If a given option is not present within the file its default value will be used. 
