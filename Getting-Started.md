@@ -94,9 +94,8 @@ Qt4.7, ncurses5, readline6, xml++2.6 qt4-opengl and ssl-dev are available as sta
 `make`
 
 ## Configuring the Build Environment
-By default Acquaman is configured for the build environment which comes pre-installed on the CLS OPI machines. If not installing on one of these machines a user configuration file must be created. See Creating a Build Config File for more details.
+By default Acquaman is configured for the build environment which comes pre-installed on the CLS OPI machines. If not installing on one of these machines a user configuration file must be created. See [[Creating a User Build Configuration|Creating-a-User-Build-Configuration]] for more details.
 
 ## Performing first build
 The build order of the Acquaman projects is important, notably that MPlot be compiled before either acquaman or the AcquamanDataServer. 
-
 
