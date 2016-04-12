@@ -50,19 +50,42 @@ private:
     QString descriptionOfThings_;
 };
 ```
-* Use K&R Style braces (that is, opening brace for classes and functions live on the same line as the definition, with the ending brace being on its own line):
+* Use K&R Style braces
+    * Class and function definitions have the brace on a new line
+    * All other braces are on the same line
+    * Cuddled braces for else statements are okay, but not required
 
 ```C++
-class someClass {
+class someClass 
+{
 public:
     void someFunction();
 };
 ```
 
 ```C++
-someClass::someFunction() {
+someClass::someFunction() 
+{
     // ...
 }
+```
+
+```C++
+    if (isTrue()) {
+        // Do Something
+    }
+    else
+    {
+        // Do the Other Thing
+    }
+```
+or
+```C++
+    if (isTrue()) {
+        // Do Something
+    } else {
+        // Do the Other Thing
+    }
 ```
 * Use tabs for spacing (not spaces)
 
